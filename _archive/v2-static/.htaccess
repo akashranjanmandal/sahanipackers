@@ -1,0 +1,8 @@
+# Send the old WordPress pages, still listed on Google, to the new page
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+RewriteRule ^services/?$ /#services [R=301,NE,L]
+RewriteRule ^about-us/?$ /#work [R=301,NE,L]
+RewriteRule ^(contact-us|give-review)/?$ /#contact [R=301,NE,L]
+DirectoryIndex index.html

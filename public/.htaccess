@@ -1,0 +1,8 @@
+# Old WordPress pages, still in Google, forward to the new site
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+RewriteRule ^services/?$ / [R=301,L]
+RewriteRule ^about-us/?$ / [R=301,L]
+RewriteRule ^(contact-us|give-review)/?$ /#quote [R=301,NE,L]
+ErrorDocument 404 /404.html
